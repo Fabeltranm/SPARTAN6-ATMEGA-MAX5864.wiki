@@ -4,6 +4,8 @@ La tarjeta Quacho-Basic-AT, para el desarrollo de hardware cuenta con la FPGA Sp
 
 Gracias al conector de 40 pines la Quacho-Basic-AT, se integra a la RaspberryPi. generando un sistema completo.
 
+![Esquema](https://raw.githubusercontent.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/master/docs/esquema.jpg)
+
 ## CARACTERÍSTICAS
 
 ## BOARD PINOUT
