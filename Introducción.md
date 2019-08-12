@@ -67,9 +67,12 @@ module sum1bcc_primitive (A, B, Ci,Cout,S);
 
 endmodule
 ```
-Observe que el HDL inicia con la descripción del módulo ``` sum1bcc_primitive``` , en donde primero se definen las  entradas  y salidas del bloque funcional , tal cual  como se estaba especificado en el bloque funcional
+Observe que el HDL inicia con la descripción del módulo ``` sum1bcc_primitive.v``` : Se definen las  entradas  y salidas del bloque funcional , tal cual  como se estaba especificado en el bloque funcional
 
-Luego se instancia las respectivas puertas lógicas (AND, OR, XOR), acorde a los resultados dados de la tabla de verdad 
+Luego se instancia las respectivas puertas lógicas (AND, OR, XOR), acorde a los resultados de la lógica de la tabla de verdad. Se resalta la definición de tres componentes ```a_ab, x_ab, cout_t ``` , de tipo ```wire ```, que no es  mas que 'cables' utilizados para conectar las salidas y entradas de unos módulos, en el actual ejemplo son conexiones de puertas. 
+
+
+Sin embargo,  como su nombre lo indica se esta realizando una descripción funcional del módulo, y en este sentido, podemos tener varios  tipos de descripción. en el archivo ``` sum1bcc.v```, pueden observar la siguiente descripción:
 
 ```verilog
 module sum1bcc (A, B, Ci,Cout,S);
@@ -81,6 +84,7 @@ module sum1bcc (A, B, Ci,Cout,S);
   output S;
 
   reg [1:0] st;
+
   assign S = st[0];
   assign Cout = st[1];
 
@@ -91,7 +95,10 @@ module sum1bcc (A, B, Ci,Cout,S);
 endmodule
 ```
 
-### Descripción Funcional 
+Se evidencia que esta nueva descripción cuenta con un  ```  Reg ```  de 2 bits ``` st ```. ``` Reg ``` , en este sentido, representan un elemento de almacenamiento de datos y conserva dicho valor hasta que se les asigna el siguiente valor.
+
+
+### Simulación  Testbench
 
 
 # Ejercicio 2 - Diseño de sumador 4 bit 
