@@ -4,7 +4,7 @@
 * [ISE](https://www.xilinx.com/getlicense)
 * [Vivado](https://www.xilinx.com/products/design-tools/vivado.html)
 * [yosys](http://www.clifford.at/yosys/)
-* [migen] https://github.com/Fabeltranm/lm32_SoC/wiki/Instalación-y-configuración-de-las-herramientas-Litex-y-migen)
+* [migen](https://github.com/Fabeltranm/lm32_SoC/wiki/Instalación-y-configuración-de-las-herramientas-Litex-y-migen)
 
 ## Instalar el IDE de su preferencia
 * [Vim](https://www.vim.org/)
