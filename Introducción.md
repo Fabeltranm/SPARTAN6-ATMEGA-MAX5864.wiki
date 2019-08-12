@@ -8,18 +8,23 @@ Book 1:[FPGAs For Dummies eBook](https://www.intel.com/content/dam/www/programma
 
 
 # Ejercicio 1 - Diseño de sumador 1 bit 
+
 diseñar Un sumador de un bit A y un bit B completo. Es decir el sumador cuenta con carrier  y se comporta acorde a la siguiente tabla de verdad 
 
-{|class="wikitable col1cen col2cen center" style="width:300px" 
+{| style="width:400px; height:200px" border="1"
+|- 
+| abc
+| def
+| ghi
+|- style="height:100px" 
+| jkl
+| style="width:200px" |mno
+| pqr
 |-
-||Fila 1, columna 1
-||Fila 1, columna 2
-|-
-||Fila 2, columna 1
-||Fila 2, columna 2 
-|-
+| stu
+| vwx
+| yz
 |}
-
 # Ejercicio 2 - Diseño de sumador 4 bit 
 
 # Ejercicio 3 - Diseño BCD-7seg
