@@ -23,12 +23,21 @@ A  | B  | Cin | Out | Cout
 1| 1 | 0 | 0| 1
 1| 1 | 1 | 1| 1
 
-# Bloque Funcional
+## Bloque Funcional
 
 Según la especificación del sumador completo de 1 bit. se deduce que el bloque o modulo funcional esta dado por la siguiente gráfica: 
 
+![Sumador 1bit](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab00-sumador/doc/bloqSum1b.jpg)
 
+## Lógica Combinacional 
 
+Optimizando el circuito, según la Tabla de verdad , podemos observar que la lógica combinación del ejercicio propuesto esta dada por:
+
+![Sumador 1bit](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab00-sumador/doc/sum1bPuertas.jpg)
+ 
+## Implementación HDL verilog
+
+Antes que nada  verifique que tenga el programa para sintetizar la descripción de hardware.
 
 
 # Ejercicio 2 - Diseño de sumador 4 bit 
