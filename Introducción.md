@@ -9,22 +9,28 @@ Book 1:[FPGAs For Dummies eBook](https://www.intel.com/content/dam/www/programma
 
 # Ejercicio 1 - Diseño de sumador 1 bit 
 
-diseñar Un sumador de un bit A y un bit B completo. Es decir el sumador cuenta con carrier  y se comporta acorde a la siguiente tabla de verdad 
+## Especificación
+Diseñar un sumador de un bit A y un bit B completo. Es decir el sumador cuenta con carrier  y se comporta acorde a la siguiente tabla de verdad.
 
-{| style="width:400px; height:200px" border="1"
-|- 
-| abc
-| def
-| ghi
-|- style="height:100px" 
-| jkl
-| style="width:200px" |mno
-| pqr
-|-
-| stu
-| vwx
-| yz
-|}
+A  | B  | Cin | Out | Cout 
+-- | -- | --  | --  |  --
+0| 0 | 0 |0 | 0
+0| 0 | 1 | 1| 0
+0| 1 | 0 | 1| 0
+0| 1 | 1 | 0| 1
+1| 0 | 0 | 1| 0
+1| 0 | 1 | 0| 1
+1| 1 | 0 | 0| 1
+1| 1 | 1 | 1| 1
+
+# Bloque Funcional
+
+Según la especificación del sumador completo de 1 bit. se deduce que el bloque o modulo funcional esta dado por la siguiente gráfica: 
+
+
+
+
+
 # Ejercicio 2 - Diseño de sumador 4 bit 
 
 # Ejercicio 3 - Diseño BCD-7seg
