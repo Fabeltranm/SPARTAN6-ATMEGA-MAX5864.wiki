@@ -1,10 +1,11 @@
 # Configuración Framework para FPGA
 ## Herramientas de Sintetización
 
-* [ISE](https://www.xilinx.com/getlicense)
+* [instalación ISE](https://www.xilinx.com/getlicense)
 * [Vivado](https://www.xilinx.com/products/design-tools/vivado.html)
 * [yosys](http://www.clifford.at/yosys/)
 * [migen](https://github.com/Fabeltranm/lm32_SoC/wiki/Instalación-y-configuración-de-las-herramientas-Litex-y-migen)
+
 
 ## Instalar el IDE de su preferencia
 * [Vim](https://www.vim.org/)
@@ -16,7 +17,7 @@ Esta guía, se basa en el editor Atom, y por lo tanto se recomienda instalar los
 
 `apm install language-verilog`
 
-
+## Instalación de ISEWebpack
 ## Instalar driver programación para FPGA
 
 Dependiendo de la tecnología FPGA y/o la tarjeta de desarrollo a usar, se debe instalar y configurar las  herramienta de inicialización, porgramación y borrado de FPGA (Ej. Digilent Adept , xc3sprog). Seguir las instrucciones de instalación de cada proveedor:
@@ -31,3 +32,4 @@ Se recomienda tener la última versión actualizada  de openOCD, para ello desca
  openocd -f quacho_basic_at.cfg -c "init;xc6s_print_dna xc6s.tap;shutdown"
 
 '''
+
