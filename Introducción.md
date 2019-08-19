@@ -99,10 +99,52 @@ Se evidencia que esta nueva descripción cuenta con un  ```  Reg ```  de 2 bits 
 
 
 ### Simulación  Testbench
-
+TODO
 
 # Ejercicio 2 - Diseño de sumador 4 bit 
 
+A partir del bloque funcional del sumador de 1 bit se puede construir el sumador de 4 bits. para ello se debe instancia 4 bloques sumadores de 1 bit.
 
+### Bloque Funcional
+
+![Sumador 4bit](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab00-sumador/doc/sum4bgeneral.jpg)
+
+Teniendo en cuenta que el sumador en paralelo de 4 bits, se puede construir a partir de la  implementación de sumadores de 1 bit, el diagrama de bloques es:
+
+![Sumador 4ibit](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab00-sumador/doc/sum4b.jpg)
+
+
+### Descripción Funcional 
+
+Como ejercicio académico, se presenta la descripción funcional del sumador de 4 bit, a partir de 4 módulos sumadores de 1 bit. Para instanciar estos módulos sumadores de 1 bit se debe usar la siguiente sintaxis
+
+```verilog
+nameOfModule  nameOfInstance(.port1(signal1),..,.portn(signaln))
+```
+
+Donde ```nameOfModule``` es el  nombre del módulo a instanciar, para este ejemplo es ```sum1bcc```.  ```nameOfInstance```, el nombre local que se le da a los módulos. Y ```Port1 ... portn``` los puertos tanto de entrada como salida del módulo instanciado. De esta manera, la descripción funcional podrá ser mas una descripción estructural organizada  gracias a la biblioteca del componente creado anteriormente; ```sum1bcc```
+
+De esta manera, el HDL del sumador de 4 bits es:
+
+```verilog
+
+module sum4bcc (xi, yi,co,zi);
+
+
+  input [3 :0] xi;
+  input [3 :0] yi;
+  output co;
+  output [3 :0] zi;
+
+  wire c1,c2,c3
+  sum1bcc s0 (.A(x[0]), .B(y[0]), .Ci(0),  .Cout(c1) ,.S(z[0]));
+  sum1bcc s1 (.A(x[1]), .B(y[1]), .Ci(c1), .Cout(c2) ,.S(z[1]));
+  sum1bcc s2 (.A(x[2]), .B(y[2]), .Ci(c2), .Cout(c3) ,.S(z[2]));
+  sum1bcc s3 (.A(x[3]), .B(y[3]), .Ci(c3), .Cout(co) ,.S(z[3]));
+
+
+endmodule
+
+```
 
 # Ejercicio 3 - Diseño BCD-7seg
