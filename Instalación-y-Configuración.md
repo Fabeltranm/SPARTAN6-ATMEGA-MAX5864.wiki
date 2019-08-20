@@ -26,12 +26,24 @@ descargar los archivos de instalaciòn de ISE DS según el sistema operativo del
 A continuación se indican los pasos acorde al sistema operativo
 
 ### Instalación en Windows
-* Descomprimir el archivo descargado  y ejecute, como administrador, el archivo **setup.exe**.
+* Descomprimir el archivo descargado  y ejecute, como administrador, el archivo **xsetup.exe**.
 * Cuando se solicite, debe seleccionar el instalador de ISEWebpack.
-* Si esta en Windows 10. se debe seguir la siguiente guía para modificar libPortability [link](https://www.xilinx.com/support/answers/62380.html) , o si lo prefiere descargue el patch de este [link](https://github.com/cbureriu/xilinx-14.7-patch-for-Win10-32-64)
+* Instale en la carpeta por defecto que indica el instalador
+* Si esta en Windows 8 ó 10. se debe seguir la siguiente guía para modificar libPortability [link](https://www.xilinx.com/support/answers/62380.html) , o si lo prefiere descargue el patch de este [link](https://github.com/cbureriu/xilinx-14.7-patch-for-Win10-32-64)
 
 ### Instalación en Linux
-TODO
+* Descargue la version de xilinx correcta para su sistema operativo, descomprima el archivo.  
+* Dar permisos de ejecución al archivo *xsetup* que se encuentra dentro de la carpeta de instalación.  
+* Cuando se solicite, debe seleccionar el instalador de ISEWebpack.  
+* Tenga presente en la ventana donde solicite instalar componentes adicionales del software, no marcar la opción *cable drivers*
+* una vez instalado el software, desde una terminal ejecute en orden las siguientes instrucciones    
+`sudo nano ~/.bashrc`    
+
+* En la ultima linea de código de este archivo, incluir el texto que se muestra    
+`source /opt/Xilinx/14.7/ISE_DS/settings64.sh`     
+cierre el archivo, cierre la terminal y ejecute una nueva terminal, con el fin que los cambios se guarden adecuadamente.    
+* Ejecute `ise` en la terminal, ya estara correctamente instalado.
+
 
 ### Configuración de licencia 
 * Abrir ***ISE Design Suite*** y hacer clic en `Help > Manager License` 
