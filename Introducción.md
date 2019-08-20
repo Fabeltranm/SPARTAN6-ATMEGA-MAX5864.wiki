@@ -157,7 +157,6 @@ Para la generación de estímulos de la señales de entrada y ver la respuesta d
 
 Para probar el módulo diseñar se debe construir el archivo testbench.v  en el cual se generan los estímulos en el tiempo  de las señales de entrada.
 
-![https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab00-sumador/doc/testbench2.jpg.png](test2)
-
+![test2](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab00-sumador/doc/testbench2.jpg.png)
 
 # Ejercicio 3 - Diseño BCD-7seg
