@@ -18,6 +18,27 @@ Esta guía, se basa en el editor Atom, y por lo tanto se recomienda instalar los
 `apm install language-verilog`
 
 ## Instalación de ISEWebpack
+### Descargar instalador
+descargar los archivos de instalaciòn de ISE DS según el sistema operativo del siguiente [link](https://www.xilinx.com/content/xilinx/en/downloadNav/design-tools/v2012_4---14_7.html)
+
+**NOTA**: si no cuenta con usuaria registrado en la pagina de Xilinx debe crear uno.
+
+A continuación se indican los pasos acorde al sistema operativo
+
+### Instalación en Windows
+* Descomprimir el archivo descargado  y ejecute, como administrador, el archivo **setup.exe**.
+* Cuando se solicite, debe seleccionar el instalador de ISEWebpack.
+* Si esta en Windows 10. se debe seguir la siguiente guía para modificar libPortability [link](https://www.xilinx.com/support/answers/62380.html) , o si lo prefiere descargue el patch de este [link](https://github.com/cbureriu/xilinx-14.7-patch-for-Win10-32-64)
+
+### Instalación en Linux
+TODO
+
+### Configuración de licencia 
+* Abrir ***ISE Design Suite*** y hacer clic en `Help > Manager License` 
+* Seleccionar en `Acquiere a License` la opción `Get Free Vivado/ISE WebPack Licence`
+* Seguir las indicaciones de la web de Xilinx para generar  y descargar la licencia.
+* Una vez descargada la licencia `Xilinx.lic`, volver a hacer clic en `Help > Manager License` y hacer clic en `Load License ...`, para cargar el archivo `Xilinx.lic`.
+
 ## Instalar driver programación para FPGA
 
 Dependiendo de la tecnología FPGA y/o la tarjeta de desarrollo a usar, se debe instalar y configurar las  herramienta de inicialización, porgramación y borrado de FPGA (Ej. Digilent Adept , xc3sprog). Seguir las instrucciones de instalación de cada proveedor:
