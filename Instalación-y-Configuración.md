@@ -1,7 +1,7 @@
 # Configuración Framework para FPGA
 ## Herramientas de Sintetización
 
-* [instalación ISE](https://www.xilinx.com/getlicense)
+* [instalación ISE](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/wiki/Instalaci%C3%B3n-y-Configuraci%C3%B3n#instalaci%C3%B3n-de-isewebpack)
 * [Vivado](https://www.xilinx.com/products/design-tools/vivado.html)
 * [yosys](http://www.clifford.at/yosys/)
 * [migen](https://github.com/Fabeltranm/lm32_SoC/wiki/Instalación-y-configuración-de-las-herramientas-Litex-y-migen)
