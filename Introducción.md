@@ -165,38 +165,34 @@ Para generar el archivo testbech.v , se recomienda seguir el procedimientos de e
 ```` verilog
 module testbench;
 
-	// Inputs
-	reg [3:0] xi;
-	reg [3:0] yi;
+  // Inputs
+  reg [3:0] xi;
+  reg [3:0] yi;
 
-	// Outputs
-	wire co;
-	wire [3:0] zi;
+  // Outputs
+  wire co;
+  wire [3:0] zi;
 
-	// Instantiate the Unit Under Test (UUT)
-	sum4b uut (
-		.xi(xi), 
-		.yi(yi), 
-		.co(co), 
-		.zi(zi)
-	);
-   
-	reg [3:0] i;
-	reg [3:0] j;
-   initial begin
-		// Initialize Inputs
-		xi = 0;
-		yi = 0;
+  // Instantiate the Unit Under Test (UUT)
+  sum4b uut (
+    .xi(xi), 
+    .yi(yi), 
+    .co(co), 
+    .zi(zi)
+  );
 
-		for (i = 0; i < 15; i = i + 1) begin
-			for (j = 0; j < 15; j = j + 1) begin
-				#10 xi = xi + 1;
-			end
-		#10 yi = yi + 1;
-		end
-	end
-      
+  initial begin
+  // Initialize Inputs
+    xi=0;
+	 for (yi = 0; yi < 16; yi = yi + 1) begin
+      if (yi==0)
+        xi=xi+1;
+      #5 $display("el valor de %d + %d = %d", xi,yi,zi) ;
+    end
+  end      
+
 endmodule
+
 ````
 
 # Ejercicio 3 - Diseño BCD-7seg
