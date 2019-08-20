@@ -159,4 +159,44 @@ Para probar el módulo diseñar se debe construir el archivo testbench.v  en el 
 
 ![test2](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab00-sumador/doc/testbench2.jpg.png)
 
+
+Para generar el archivo testbech.v , se recomienda seguir el procedimientos de este [link](https://www.xilinx.com/support/documentation/sw_manuals/xilinx10/isehelp/ise_c_simulation_test_bench.htm) y  copie en el archivo lo siguiente:
+
+```` verilog
+module testbench;
+
+	// Inputs
+	reg [3:0] xi;
+	reg [3:0] yi;
+
+	// Outputs
+	wire co;
+	wire [3:0] zi;
+
+	// Instantiate the Unit Under Test (UUT)
+	sum4b uut (
+		.xi(xi), 
+		.yi(yi), 
+		.co(co), 
+		.zi(zi)
+	);
+   
+	reg [3:0] i;
+	reg [3:0] j;
+   initial begin
+		// Initialize Inputs
+		xi = 0;
+		yi = 0;
+
+		for (i = 0; i < 15; i = i + 1) begin
+			for (j = 0; j < 15; j = j + 1) begin
+				#10 xi = xi + 1;
+			end
+		#10 yi = yi + 1;
+		end
+	end
+      
+endmodule
+````
+
 # Ejercicio 3 - Diseño BCD-7seg
