@@ -184,7 +184,7 @@ module testbench;
   initial begin
   // Initialize Inputs
     xi=0;
-	 for (yi = 0; yi < 16; yi = yi + 1) begin
+    for (yi = 0; yi < 16; yi = yi + 1) begin
       if (yi==0)
         xi=xi+1;
       #5 $display("el valor de %d + %d = %d", xi,yi,zi) ;
@@ -194,5 +194,9 @@ module testbench;
 endmodule
 
 ````
+Una vez, copie el archivo genere la simulación  y revise los resultados  dados
+
+### Implementar el diseño en la FPGA
+
 
 # Ejercicio 3 - Diseño BCD-7seg
