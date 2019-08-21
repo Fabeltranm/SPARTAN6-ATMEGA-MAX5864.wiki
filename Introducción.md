@@ -205,17 +205,16 @@ Para la implementación física del diseño, sumador 4bit,  se debe realizar el 
 Antes de implementar en la FPGA, la sintetización , se debe  crear/editar el Archivo UCF o XDC, para ISE o VIVADO. Para mayor información se recomienda leer la guia de User Constraints File de Xilinx de este [link](https://www.xilinx.com/support/documentation/sw_manuals/xilinx14_7/cgd.pdf) 
 
 #### User Constraints File 
-The User Constraint File (UCF), es un archivo  generado por el usuario, y donde se declara explicitamente las restricciones de implementanción  
-####  Tarjetas de desarrollo
+The User Constraint File (UCF), es un archivo  generado por el usuario, y donde se declara explicitamente las restricciones de implementanción. El archivo UCF da la información  para conectar los puertos de entrada y salida de diseño, sum4b, con los pines físicos de la FPGA.
 
-Para mayor información se recomienda descargar y leer el datasheet de la tarjeta que este usando en el proyecto. a continuación se presenta un pequeño listados de las tarjetas y de os archivos UCF de las mismas.
+Para mayor información se recomienda descargar y leer el datasheet de la tarjeta que este usando en el proyecto. a continuación se presenta un pequeño listados de las tarjetas y los archivos UCF de las mismas.
 
 * [QUACHO-BASIC-AT](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/wiki) 
 * [Basys 2 ](https://reference.digilentinc.com/reference/programmable-logic/basys-2/reference-manual) descargar  [UCF master](https://reference.digilentinc.com/_media/reference/programmable-logic/basys-2/basys2_100_250general.zip)
 
 Hay varios métodos para crear el archivo UCF, por ahora, se realiza con el editor de texto.  Para ello en la carpeta del proyecto crear el archivo  `sum4b.ucf`. luego  copiar en dicho archivo la siguiente 
 
-```Verilog
+```
 # Pin assignment for LEDs  of out sum
 NET "co" LOC = "N5" ;  # Bank = 2, Signal name = LD4
 NET "zi<3>" LOC = "P6" ; # Bank = 2, Signal name = LD3
@@ -235,4 +234,5 @@ NET "yi<1>" LOC = "L3";  # Bank = 3, Signal name = SW1
 NET "yi<0>" LOC = "P11";  # Bank = 2, Signal name = SW0
 
 ```
+
 # Ejercicio 3 - Diseño BCD-7seg
