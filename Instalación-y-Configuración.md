@@ -34,19 +34,31 @@ A continuación se indican los pasos acorde al sistema operativo
 ### Instalación en Linux
 * Descomprima el archivo descargado,  y en `Terminal` ingrese a la carpeta descomprimida 
 * Dar permisos de ejecución al archivo *xsetup* para ello digital el siguiente comando:
-`sudo chmod +x xsetup`
+
+```sudo chmod +x xsetup```
+
 **Nota:** observe si se encuentra al interior de la carpeta Xilinx que , acaba de descomprimir . y que el bash  no informe de error al dar los permisos  del archivo
-* Para lanzar el wizard de instalación en la `Terminal`, ejecutar el siguiente comando:
-`sudo ./xsetup`.
-* Se recomienda instalar Xilinx  en la dirección `opt/Xilinx`. para ello observe  si el wizard de instalación  tiene configurada la misma.
+
+* Para lanzar el wizard de instalación en la `Terminal`, ejecutar el comando:
+
+```sudo ./xsetup```
+
+* Se recomienda instalar Xilinx  en la dirección `opt/Xilinx`. para ello, observe  si el wizard de instalación  tiene configurada la misma.
+
 **Nota:** Tenga presente en la ventana donde solicite instalar componentes adicionales del software, no marcar la opción *install cable drivers*
 * Cuando se solicite, debe seleccionar el instalador de ISEWebpack.  
-* una vez instalado el software, desde una terminal ejecute en orden las siguientes instrucciones    
-`sudo nano ~/.bashrc`    
 
-* En la ultima linea de código de este archivo, incluir el texto que se muestra    
-`source /opt/Xilinx/14.7/ISE_DS/settings64.sh`     
-cierre el archivo, cierre la terminal y ejecute una nueva terminal, con el fin que los cambios se guarden adecuadamente.    
+#### Configuración del Path
+
+* Una vez instalado el software, desde la `Terminal' ejecute en orden las siguientes instrucciones    
+
+''' echo "PATH=\$PATH:/opt/Xilinx/14.7/ISE_DS/ISE/bin/lin64/" >> ~/.bashrc echo "export PATH" >> ~/.bashrc```
+
+* Si no desea tener el PATH  fijo  ejecute el siguiente comando, antes de  iniciar ISE:
+ 
+```source /opt/Xilinx/14.7/ISE_DS/settings64.sh```
+
+
 * Ejecute `ise` en la terminal, ya estara correctamente instalado.
 
 
