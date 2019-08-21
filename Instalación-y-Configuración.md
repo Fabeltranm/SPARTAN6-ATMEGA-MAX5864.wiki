@@ -15,7 +15,9 @@
 
 Esta guía, se basa en el editor Atom, y por lo tanto se recomienda instalar los siguientes paquetes en este IDE:
 
-`apm install language-verilog`
+```
+apm install language-verilog
+```
 
 ## Instalación de ISEWebpack
 ### Descargar instalador
@@ -35,13 +37,17 @@ A continuación se indican los pasos acorde al sistema operativo
 * Descomprima el archivo descargado,  y en `Terminal` ingrese a la carpeta descomprimida 
 * Dar permisos de ejecución al archivo *xsetup* para ello digital el siguiente comando:
 
-```sudo chmod +x xsetup```
+```
+sudo chmod +x xsetup
+```
 
 **Nota:** observe si se encuentra al interior de la carpeta Xilinx que , acaba de descomprimir . y que el bash  no informe de error al dar los permisos  del archivo
 
 * Para lanzar el wizard de instalación en la `Terminal`, ejecutar el comando:
 
-```sudo ./xsetup```
+```
+sudo ./xsetup
+```
 
 * Se recomienda instalar Xilinx  en la dirección `opt/Xilinx`. para ello, observe  si el wizard de instalación  tiene configurada la misma.
 
@@ -52,11 +58,15 @@ A continuación se indican los pasos acorde al sistema operativo
 
 * Una vez instalado el software, desde la `Terminal' ejecute en orden las siguientes instrucciones    
 
-''' echo "PATH=\$PATH:/opt/Xilinx/14.7/ISE_DS/ISE/bin/lin64/" >> ~/.bashrc echo "export PATH" >> ~/.bashrc```
+```
+echo "PATH=\$PATH:/opt/Xilinx/14.7/ISE_DS/ISE/bin/lin64/" >> ~/.bashrc echo "export PATH" >> ~/.bashrc
+```
 
 * Si no desea tener el PATH  fijo  ejecute el siguiente comando, antes de  iniciar ISE:
  
-```source /opt/Xilinx/14.7/ISE_DS/settings64.sh```
+```
+source /opt/Xilinx/14.7/ISE_DS/settings64.sh
+```
 
 
 * Ejecute `ise` en la terminal, ya estara correctamente instalado.
