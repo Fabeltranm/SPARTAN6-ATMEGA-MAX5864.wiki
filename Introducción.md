@@ -26,13 +26,13 @@ A  | B  | Cin | Out | Cout
 
 Según la especificación del sumador completo de 1 bit. se deduce que el bloque o modulo funcional esta dado por la siguiente gráfica: 
 
-![Sumador 1bit](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab00-sumador/doc/bloqSum1b.jpg)
+![Sumador 1bit](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab01-sumador1b/doc/bloqSum1b.jpg)
 
 ## Lógica Combinacional 
 
 Optimizando el circuito, según la Tabla de verdad , podemos observar que la lógica combinación del ejercicio propuesto esta dada por:
 
-![Sumador 1bit](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab00-sumador/doc/sum1bPuertas.jpg)
+![Sumador 1bit](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab01-sumador1b/doc/sum1bPuertas.jpg)
  
 ## Implementación HDL verilog
 
@@ -40,7 +40,7 @@ Antes que nada  verifique que tenga el programa para sintetizar la descripción 
 
 ### Descripción Funcional 
 
-Una vez abierto el  framework  de su preferencia, digitar o copiar el siguiente código, si lo prefiere puede descargar el código del repositorio en este [link](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/tree/master/lab/lab00-sumador)
+Una vez abierto el  framework  de su preferencia, digitar o copiar el siguiente código, si lo prefiere puede descargar el código del repositorio en este [link](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/tree/master/lab/lab01-sumador1b)
 
 ```verilog
 
@@ -108,11 +108,11 @@ A partir del bloque funcional del sumador de 1 bit se puede construir el sumador
 
 ### Bloque Funcional
 
-![Sumador 4bit](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab00-sumador/doc/sum4bgeneral.jpg)
+![Sumador 4bit](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab02-sumador4b/doc/sum4bgeneral.jpg)
 
 Teniendo en cuenta que el sumador en paralelo de 4 bits, se puede construir a partir de la  implementación de sumadores de 1 bit, el diagrama de bloques es:
 
-![Sumador 4ibit](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab00-sumador/doc/sum4b.jpg)
+![Sumador 4ibit](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab02-sumador4b/doc/sum4b.jpg)
 
 
 ### Descripción Funcional 
@@ -153,11 +153,11 @@ En conclusión el proyecto de sumador de 4 bit, debe tener dos archivos de HDL: 
 
 Para la generación de estímulos de la señales de entrada y ver la respuesta de la señales de salida, se puede hacer uso  de un módulo  Verilog  que  genere dichas pruebas. 
 
-![Testbench](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab00-sumador/doc/testbench.jpg)
+![Testbench](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab02-sumador4b/doc/testbench.jpg)
 
 Para probar el módulo diseñar se debe construir el archivo testbench.v  en el cual se generan los estímulos en el tiempo  de las señales de entrada.
 
-![test2](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab00-sumador/doc/testbench2.jpg.png)
+![test2](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab02-sumador4b/doc/testbench2.jpg.png)
 
 
 Para generar el archivo testbech.v , se recomienda seguir el procedimientos de este [link](https://www.xilinx.com/support/documentation/sw_manuals/xilinx10/isehelp/ise_c_simulation_test_bench.htm) y  copie en el archivo lo siguiente:
@@ -200,7 +200,7 @@ Una vez, copie el archivo genere la simulación  y revise los resultados  dados
 
 Para la implementación física del diseño, sumador 4bit,  se debe realizar el mapeo delos puertos de entrada y salida del componente diseñado, en este caso sumador de 4 bit, con los pines físicos de la FPGA  que alojara el diseño electrónico
 
-![mapeo](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab00-sumador/doc/sum4b%20mapeoFPGA.jpg)
+![mapeo](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab02-sumador4b/doc/sum4b%20mapeoFPGA.jpg)
 
 Antes de implementar en la FPGA, la sintetización , se debe  crear/editar el Archivo UCF o XDC, para ISE o VIVADO. Para mayor información se recomienda leer la guia de User Constraints File de Xilinx de este [link](https://www.xilinx.com/support/documentation/sw_manuals/xilinx14_7/cgd.pdf) 
 
@@ -214,7 +214,7 @@ Para mayor información se recomienda descargar y leer el datasheet de la tarjet
 
 Si se toma como ejemplo la tarjeta de desarrollo **Basys 2**, se observa en el esquemático la conexión de los interruptores y los leds  con los pines de la FPGA SPARTAN 3E.  Por lo tanto, al crear el archivo UCF, se debe tener en cuenta este mapa de conexiones:
 
-![basys2](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab00-sumador/doc/basys2.png)
+![basys2](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab02-sumador4b/doc/basys2.png)
 
 Hay varios métodos para crear el archivo UCF, por ahora, se realiza con el editor de texto.  Para ello en la carpeta del proyecto crear el archivo  `sum4b.ucf`. luego  copiar en dicho archivo la siguiente 
 
