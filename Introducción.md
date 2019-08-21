@@ -210,8 +210,8 @@ The User Constraint File (UCF), es un archivo  generado por el usuario, y donde 
 
 Para mayor información se recomienda descargar y leer el datasheet de la tarjeta que este usando en el proyecto. a continuación se presenta un pequeño listados 
 
-*[QUACHO-BASIC-AT](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/wiki) 
-* [Basys 2 ](https://reference.digilentinc.com/reference/programmable-logic/basys-2/reference-manual) [UCF master](https://reference.digilentinc.com/_media/reference/programmable-logic/basys-2/basys2_100_250general.zip)
+* [QUACHO-BASIC-AT](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/wiki) 
+* [Basys 2 ](https://reference.digilentinc.com/reference/programmable-logic/basys-2/reference-manual) descargar  [UCF master](https://reference.digilentinc.com/_media/reference/programmable-logic/basys-2/basys2_100_250general.zip)
 
 
 # Ejercicio 3 - Diseño BCD-7seg
