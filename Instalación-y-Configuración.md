@@ -19,7 +19,7 @@ Esta guía, se basa en el editor Atom, y por lo tanto se recomienda instalar los
 
 ## Instalación de ISEWebpack
 ### Descargar instalador
-descargar los archivos de instalaciòn de ISE DS según el sistema operativo del siguiente [link](https://www.xilinx.com/content/xilinx/en/downloadNav/design-tools/v2012_4---14_7.html)
+descargar los archivos de instalaciòn de ISE DS según el sistema operativo del siguiente [link](https://www.xilinx.com/content/xilinx/en/downloadNav/design-tools/v2012_4---14_7.html) o [link Windows 10](https://www.xilinx.com/member/forms/download/xef.html?filename=Xilinx_ISE_S6_Win10_14.7_ISE_VMs_0206_1.zip)
 
 **NOTA**: si no cuenta con usuaria registrado en la pagina de Xilinx debe crear uno.
 
@@ -29,13 +29,18 @@ A continuación se indican los pasos acorde al sistema operativo
 * Descomprimir el archivo descargado  y ejecute, como administrador, el archivo **xsetup.exe**.
 * Cuando se solicite, debe seleccionar el instalador de ISEWebpack.
 * Instale en la carpeta por defecto que indica el instalador
-* Si esta en Windows 8 ó 10. se debe seguir la siguiente guía para modificar libPortability [link](https://www.xilinx.com/support/answers/62380.html) , o si lo prefiere descargue el patch de este [link](https://github.com/cbureriu/xilinx-14.7-patch-for-Win10-32-64)
+* Si esta en Windows 8 ó 10.  y tiene problemas al iniciar ISE,  debe seguir la siguiente guía para modificar libPortability [link](https://www.xilinx.com/support/answers/62380.html) , o si lo prefiere descargue el patch de este [link](https://github.com/cbureriu/xilinx-14.7-patch-for-Win10-32-64)
 
 ### Instalación en Linux
-* Descargue la version de xilinx correcta para su sistema operativo, descomprima el archivo.  
-* Dar permisos de ejecución al archivo *xsetup* que se encuentra dentro de la carpeta de instalación.  
+* Descomprima el archivo descargado,  y en `Terminal` ingrese a la carpeta descomprimida 
+* Dar permisos de ejecución al archivo *xsetup* para ello digital el siguiente comando:
+`sudo chmod +x xsetup`
+**Nota:** observe si se encuentra al interior de la carpeta Xilinx que , acaba de descomprimir . y que el bash  no informe de error al dar los permisos  del archivo
+* Para lanzar el wizard de instalación en la `Terminal`, ejecutar el siguiente comando:
+`sudo ./xsetup`.
+* Se recomienda instalar Xilinx  en la dirección `opt/Xilinx`. para ello observe  si el wizard de instalación  tiene configurada la misma.
+**Nota:** Tenga presente en la ventana donde solicite instalar componentes adicionales del software, no marcar la opción *install cable drivers*
 * Cuando se solicite, debe seleccionar el instalador de ISEWebpack.  
-* Tenga presente en la ventana donde solicite instalar componentes adicionales del software, no marcar la opción *cable drivers*
 * una vez instalado el software, desde una terminal ejecute en orden las siguientes instrucciones    
 `sudo nano ~/.bashrc`    
 
@@ -53,7 +58,9 @@ cierre el archivo, cierre la terminal y ejecute una nueva terminal, con el fin q
 
 ## Instalar driver programación para FPGA
 
+Nota: si se intala ISE Webpack o Vivado IDE, con los driver de programación, y se desea usar iMPACT 
 Dependiendo de la tecnología FPGA y/o la tarjeta de desarrollo a usar, se debe instalar y configurar las  herramienta de inicialización, porgramación y borrado de FPGA (Ej. Digilent Adept , xc3sprog). Seguir las instrucciones de instalación de cada proveedor:
+
 
 * [Digilent Adept](https://reference.digilentinc.com/reference/software/adept/start?redirect=1#software_downloads). En linux instalar Runtime y Utilities
 * [xc3sprog](http://xc3sprog.sourceforge.net/)
@@ -61,8 +68,9 @@ Dependiendo de la tecnología FPGA y/o la tarjeta de desarrollo a usar, se debe 
 
 ´openOCD´, ademas de programar el firmware y ser una herramienta para el Debug en el chip, es útil para descargar el bitstream a la FPGA o a la Flash.
 Se recomienda tener la última versión actualizada  de openOCD, para ello descargar el código fuente del link: [https://sourceforge.net/p/openocd/code/ci/master/tree/](https://sourceforge.net/p/openocd/code/ci/master/tree/).  para cargar el bitstream, a la FPGA debe ejecutar el siguiente comando  
-'''
+
+```
  openocd -f quacho_basic_at.cfg -c "init;xc6s_print_dna xc6s.tap;shutdown"
 
-'''
+```
 
