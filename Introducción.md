@@ -198,5 +198,11 @@ Una vez, copie el archivo genere la simulación  y revise los resultados  dados
 
 ### Implementar el diseño en la FPGA
 
+Para la implementación física del diseño, sumador 4bit,  se debe realizar el mapeo delos puertos de entrada y salida del componente diseñado, en este caso sumador de 4 bit, con los pines físicos de la FPGA  que alojara el diseño electrónico
+
+![mapeo](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab00-sumador/doc/sum4b%20mapeoFPGA.jpg)
+
+Antes de implementar en la FPGA, la sintetización , se debe  editar el Archivo UCF o XDC, para ISE o VIVADO
+
 
 # Ejercicio 3 - Diseño BCD-7seg
