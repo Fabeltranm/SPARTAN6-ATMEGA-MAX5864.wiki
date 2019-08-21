@@ -208,10 +208,31 @@ Antes de implementar en la FPGA, la sintetización , se debe  crear/editar el Ar
 The User Constraint File (UCF), es un archivo  generado por el usuario, y donde se declara explicitamente las restricciones de implementanción  
 ####  Tarjetas de desarrollo
 
-Para mayor información se recomienda descargar y leer el datasheet de la tarjeta que este usando en el proyecto. a continuación se presenta un pequeño listados 
+Para mayor información se recomienda descargar y leer el datasheet de la tarjeta que este usando en el proyecto. a continuación se presenta un pequeño listados de las tarjetas y de os archivos UCF de las mismas.
 
 * [QUACHO-BASIC-AT](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/wiki) 
 * [Basys 2 ](https://reference.digilentinc.com/reference/programmable-logic/basys-2/reference-manual) descargar  [UCF master](https://reference.digilentinc.com/_media/reference/programmable-logic/basys-2/basys2_100_250general.zip)
 
+Hay varios métodos para crear el archivo UCF, por ahora, se realiza con el editor de texto.  Para ello en la carpeta del proyecto crear el archivo  `sum4b.ucf`. luego  copiar en dicho archivo la siguiente 
 
+```Verilog
+# Pin assignment for LEDs  of out sum
+NET "co" LOC = "N5" ;  # Bank = 2, Signal name = LD4
+NET "zi<3>" LOC = "P6" ; # Bank = 2, Signal name = LD3
+NET "zi<2>" LOC = "P7" ; # Bank = 3, Signal name = LD2
+NET "zi<1>" LOC = "M11" ; # Bank = 2, Signal name = LD1
+NET "zi<0>" LOC = "M5" ;  # Bank = 2, Signal name = LD0
+
+# Pin assignment for SWs
+NET "xi<3>" LOC = "N3";  # Bank = 2, Signal name = SW7
+NET "xi<2>" LOC = "E2";  # Bank = 3, Signal name = SW6
+NET "xi<1>" LOC = "F3";  # Bank = 3, Signal name = SW5
+NET "xi<0>" LOC = "G3";  # Bank = 3, Signal name = SW4
+
+NET "yi<3>" LOC = "B4";  # Bank = 3, Signal name = SW3
+NET "yi<2>" LOC = "K3";  # Bank = 3, Signal name = SW2
+NET "yi<1>" LOC = "L3";  # Bank = 3, Signal name = SW1
+NET "yi<0>" LOC = "P11";  # Bank = 2, Signal name = SW0
+
+```
 # Ejercicio 3 - Diseño BCD-7seg
