@@ -202,7 +202,7 @@ Para la implementación física del diseño, sumador 4bit,  se debe realizar el 
 
 ![mapeo](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab00-sumador/doc/sum4b%20mapeoFPGA.jpg)
 
-Antes de implementar en la FPGA, la sintetización , se debe  editar el Archivo UCF o XDC, para ISE o VIVADO
+Antes de implementar en la FPGA, la sintetización , se debe  crear/editar el Archivo UCF o XDC, para ISE o VIVADO. para mayor información se recpmienda leer la guia de constantes de Xilinx de este [link](https://www.xilinx.com/support/documentation/sw_manuals/xilinx14_7/cgd.pdf) 
 
 
 # Ejercicio 3 - Diseño BCD-7seg
