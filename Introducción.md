@@ -204,7 +204,7 @@ Para la implementación física del diseño, sumador 4bit,  se debe realizar el 
 
 Antes de implementar en la FPGA, la sintetización , se debe  crear/editar el Archivo UCF o XDC, para ISE o VIVADO. Para mayor información se recomienda leer la guia de User Constraints File de Xilinx de este [link](https://www.xilinx.com/support/documentation/sw_manuals/xilinx14_7/cgd.pdf) 
 
-#### User Constraints File 
+#### crear el UCF User Constraints File 
 The User Constraint File (UCF), es un archivo  generado por el usuario, y donde se declara explicitamente las restricciones de implementanción. El archivo UCF da la información  para conectar los puertos de entrada y salida de diseño, sum4b, con los pines físicos de la FPGA.
 
 Para mayor información se recomienda descargar y leer el datasheet de la tarjeta que este usando en el proyecto. a continuación se presenta un pequeño listados de las tarjetas y los archivos UCF de las mismas.
@@ -234,5 +234,10 @@ NET "yi<1>" LOC = "L3";  # Bank = 3, Signal name = SW1
 NET "yi<0>" LOC = "P11";  # Bank = 2, Signal name = SW0
 
 ```
+#### Generar el bitstream
+
+Por último, se crear el archivo bitstream. Archivo que contiene la información de programación para un FPGA. Es decir contiene el flujo de bits  especifico  para cada FPGA y que se comporte acorde al diseñado.
+
+* En ISE DS,  se debe hacer doble clic en **"Generate Programming File"** para generar el archivo de bits y descargarlo en su placa FPGA. 
 
 # Ejercicio 3 - Diseño BCD-7seg
