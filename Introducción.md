@@ -212,6 +212,10 @@ Para mayor información se recomienda descargar y leer el datasheet de la tarjet
 * [QUACHO-BASIC-AT](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/wiki) 
 * [Basys 2 ](https://reference.digilentinc.com/reference/programmable-logic/basys-2/reference-manual) descargar  [UCF master](https://reference.digilentinc.com/_media/reference/programmable-logic/basys-2/basys2_100_250general.zip)
 
+Si se toma como ejemplo la tarjeta de desarrollo **Basys 2**, se observa en el esquemático la conexión de los interruptores y los leds  con los pines de la FPGA SPARTAN 3E.  Por lo tanto, al crear el archivo UCF, se debe tener en cuenta este mapa de conexiones:
+
+![basys2](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab00-sumador/doc/basys2.png)
+
 Hay varios métodos para crear el archivo UCF, por ahora, se realiza con el editor de texto.  Para ello en la carpeta del proyecto crear el archivo  `sum4b.ucf`. luego  copiar en dicho archivo la siguiente 
 
 ```
