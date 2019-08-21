@@ -244,4 +244,13 @@ Por último, se crear el archivo bitstream. Archivo que contiene la información
 
 * En ISE DS,  se debe hacer doble clic en **"Generate Programming File"** para generar el archivo de bits y descargarlo en su placa FPGA. 
 
+#### Cargar  bitstream a FPGA
+
+Según el el IDE que este usando debe seleccionar el software con el que va a cargar el bitstream a la FPGA
+
+* iMPACT (Xilinx): En ISE DS, hacer doble clic en  **"Configure Target Device"** y sigas las instrucciones
+* Digilent:  TODO
+* OpenOCD:   TODO
+
+
 # Ejercicio 3 - Diseño BCD-7seg
