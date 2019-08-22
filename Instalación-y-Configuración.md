@@ -80,7 +80,8 @@ source /opt/Xilinx/14.7/ISE_DS/settings64.sh
 
 ## Instalar driver programación para FPGA
 
-Nota: si se intala ISE Webpack o Vivado IDE, con los driver de programación, y se desea usar iMPACT 
+Nota: si se instala ISE Webpack o Vivado IDE, con los driver de programación, y se desea usar iMPACT  no es necesario realizar los pasos  que a continuación se describen.
+
 Dependiendo de la tecnología FPGA y/o la tarjeta de desarrollo a usar, se debe instalar y configurar las  herramienta de inicialización, porgramación y borrado de FPGA (Ej. Digilent Adept , xc3sprog). Seguir las instrucciones de instalación de cada proveedor:
 
 
