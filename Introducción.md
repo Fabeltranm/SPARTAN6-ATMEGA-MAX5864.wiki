@@ -198,16 +198,16 @@ Una vez, copie el archivo genere la simulación  y revise los resultados  dados
 
 ### Implementar el diseño en la FPGA
 
-Para la implementación física del diseño, sumador 4bit,  se debe realizar el mapeo delos puertos de entrada y salida del componente diseñado, en este caso sumador de 4 bit, con los pines físicos de la FPGA  que alojara el diseño electrónico
+Para la implementación física del diseño, sumador 4bit,  se debe realizar el mapeo de los puertos de entrada y salida del componente diseñado, en este caso sumador de 4 bit, con los pines físicos de la FPGA  que alojara el diseño electrónico.
 
 ![mapeo](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab02-sumador4b/doc/sum4b%20mapeoFPGA.jpg)
 
-Antes de implementar en la FPGA, la sintetización , se debe  crear/editar el Archivo UCF o XDC, para ISE o VIVADO. Para mayor información se recomienda leer la guia de User Constraints File de Xilinx de este [link](https://www.xilinx.com/support/documentation/sw_manuals/xilinx14_7/cgd.pdf) 
+Antes de implementar en la FPGA la sintetización , se debe  crear/editar el Archivo UCF o XDC, para ISE o VIVADO. Para mayor información se recomienda leer la guia de User Constraints File de Xilinx de este [link](https://www.xilinx.com/support/documentation/sw_manuals/xilinx14_7/cgd.pdf) 
 
 #### crear el UCF User Constraints File 
 The User Constraint File (UCF), es un archivo  generado por el usuario, y donde se declara explicitamente las restricciones de implementanción. El archivo UCF da la información  para conectar los puertos de entrada y salida de diseño, sum4b, con los pines físicos de la FPGA.
 
-Para mayor información se recomienda descargar y leer el datasheet de la tarjeta que este usando en el proyecto. a continuación se presenta un pequeño listados de las tarjetas y los archivos UCF de las mismas.
+Para mayor información se recomienda descargar y leer el datasheet de la tarjeta que este usando en el proyecto. A continuación se presenta un pequeño listados de las tarjetas y los archivos UCF de las mismas.
 
 * [QUACHO-BASIC-AT](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/wiki) 
 * [Basys 2 ](https://reference.digilentinc.com/reference/programmable-logic/basys-2/reference-manual) descargar  [UCF master](https://reference.digilentinc.com/_media/reference/programmable-logic/basys-2/basys2_100_250general.zip)
