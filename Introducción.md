@@ -254,3 +254,22 @@ Según el el IDE que este usando debe seleccionar el software con el que va a ca
 
 
 # Ejercicio 3 - Diseño BCD-7seg
+
+En este punto, ya se estar en la capacidad de describir e implementar Hardware sencillo, con la ayuda de herramientas computaciones.  y como se vio en los dos ejemplos anteriores, la suma se visualiza en leds,  algo que es difícil para  validad visualmente la respuesta. Por lo tanto, es aconsejable tener una visualización mas acorde a las necesidades, como por ejemplo  visualizar los resultados en el [ Display 7 Segmentos](https://en.wikipedia.org/wiki/Seven-segment_display) 
+
+En este Ejercicio se propone que realicen el diseño, sintentización e implementación del Display de 7 sergmentos, el cual permita visualizar números  en representación hexadecimal (0x0 a 0xF).  En el siguiente gráfico, se observa cual es el funcionamiento deseado del display:
+
+![Display gif](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Seven_segment_display-animated.gif/478px-Seven_segment_display-animated.gif)
+
+A continuación se presentan los pasos recomendados para el ejercicio:
+
+* ** Definir la caja funcional del BCD**: 
+
+![bcd_black](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/Lab03-BCD2SSeg/doc/BCD2SSeg.jpg)
+
+Si observa la caja negra/ funcional  ademas  de la salidad de 7 segmentos contiene  una salida `An`. esta salida es para conectar eventualmente el ánodo del display y  poder hacer visualización dinámica, cuando se tiene mas de un display conectado.
+
+
+
+
+![bcd_impl](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/Lab03-BCD2SSeg/doc/BCD2SSeg_imple.jpg)
