@@ -290,6 +290,9 @@ Para ello recuerde  que puede hacer uso, bien sea, de las tablas de verdad o de 
 
 ** Compruebe el funcionamiento **
 
-> **NOTA:** la solución del ejercicio la encuentra en el siguiente 
+> **NOTA:** La solución del ejercicio la encuentra en el siguiente [link](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/tree/master/lab)
+
 
 ** Bonus **.  Implantar la visualización dinámica de 4 displays 
+
+
