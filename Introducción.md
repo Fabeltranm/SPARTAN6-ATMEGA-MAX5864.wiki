@@ -273,11 +273,19 @@ Si observa la caja negra/ funcional  ademas  de la salidad de 7 segmentos contie
 
 * ** Definir la descripción Funcional **
 
-Para ello recuerde  que puede hacer uso, bien sea, de las tablas de verdad o de la descripción algorítmica del BCD a  siete segmentos. Recuerde que cada Segmento es una salida  del diseño. Ejemplo, si desea  visualizar el número **1**, la salida seria  de `Sseg es 0110000`. observe la grafica a continuación, que elñ ayuda a  generar las salidas acorde al número de entrada 
+Para ello recuerde  que puede hacer uso, bien sea, de las tablas de verdad o de la descripción algorítmica del BCD a  siete segmentos. Recuerde que cada Segmento es una salida  del diseño. Ejemplo, si desea  visualizar el número **1**, la salida seria  de `Sseg es 0110000`. observe la gráfica a continuación, para generar las salidas acorde al número de entrada.
 
 (https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/7_segment_display_labeled.svg/1024px-7_segment_display_labeled.svg.png)
 
 
+* ** Definir en  HDL el comportamiento del sistema ** :  Use Verilog para hacer la descripción funcional
+* ** simulación de Sistema ** :  Use el Testbench para este fin.
+* ** Implementación en la FPGA ** :   crea el archivo UCF o XCF  e implemente  en la FPGA el sistema diseñado.  En la siguiente gráfica  se da un ejemplo de la implementan del `BCD to SSEG` en la tarjeta Basys2 
 
 
 ![bcd_impl](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/Lab03-BCD2SSeg/doc/BCD2SSeg_imple.jpg)
+
+
+* ** Compruebe el funcionamiento **
+
+* ** Bonus **.  Implentar la visualización dinámica de 4 displays 
