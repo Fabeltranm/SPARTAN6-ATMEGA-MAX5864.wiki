@@ -260,7 +260,9 @@ En este punto, ya se estar en la capacidad de describir e implementar Hardware s
 En este Ejercicio se propone que realicen el diseño, sintentización e implementación del Display de 7 sergmentos, el cual permita visualizar números  en representación hexadecimal (0x0 a 0xF).  En el siguiente gráfico, se observa cual es el funcionamiento deseado del display:
 
 
- ![Display gif](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Seven_segment_display-animated.gif/478px-Seven_segment_display-animated.gif) | ![sseg] Imagen tomada de [User:Guam + Various](https://commons.wikimedia.org/wiki/File:Seven_segment_display-animated.gif)
+![gif display](https://upload.wikimedia.org/wikipedia/commons/2/2b/Seven_segment_display-animated.gif)
+
+Imagen tomada de [User:Guam + Various](https://commons.wikimedia.org/wiki/File:Seven_segment_display-animated.gif)
 
 A continuación se presentan los pasos recomendados para el ejercicio:
 
@@ -275,17 +277,19 @@ Si observa la caja negra/ funcional  ademas  de la salidad de 7 segmentos contie
 
 Para ello recuerde  que puede hacer uso, bien sea, de las tablas de verdad o de la descripción algorítmica del BCD a  siete segmentos. Recuerde que cada Segmento es una salida  del diseño. Ejemplo, si desea  visualizar el número **1**, la salida seria  de `Sseg es 0110000`. observe la gráfica a continuación, para generar las salidas acorde al número de entrada.
 
-(https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/7_segment_display_labeled.svg/1024px-7_segment_display_labeled.svg.png)
+![sseg](https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/7_segment_display_labeled.svg/1024px-7_segment_display_labeled.svg.png)
 
 
-* ** Definir en  HDL el comportamiento del sistema ** :  Use Verilog para hacer la descripción funcional
-* ** simulación de Sistema ** :  Use el Testbench para este fin.
-* ** Implementación en la FPGA ** :   crea el archivo UCF o XCF  e implemente  en la FPGA el sistema diseñado.  En la siguiente gráfica  se da un ejemplo de la implementan del `BCD to SSEG` en la tarjeta Basys2 
+* Definir en  HDL el comportamiento del sistema ** :  Use Verilog para hacer la descripción funcional
+** simulación de Sistema ** :  Use el Testbench para este fin.
+** Implementación en la FPGA ** :   crea el archivo UCF o XCF  e implemente  en la FPGA el sistema diseñado.  En la siguiente gráfica  se da un ejemplo de la implementan del `BCD to SSEG` en la tarjeta Basys2 
 
 
 ![bcd_impl](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/Lab03-BCD2SSeg/doc/BCD2SSeg_imple.jpg)
 
 
-* ** Compruebe el funcionamiento **
+** Compruebe el funcionamiento **
 
-* ** Bonus **.  Implentar la visualización dinámica de 4 displays 
+> **NOTA:** la solución del ejercicio la encuentra en el siguiente 
+
+** Bonus **.  Implantar la visualización dinámica de 4 displays 
