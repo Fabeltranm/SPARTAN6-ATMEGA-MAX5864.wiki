@@ -260,6 +260,9 @@ En este punto, ya se estar en la capacidad de describir e implementar Hardware s
 En este Ejercicio se propone que realicen el diseño, sintentización e implementación del Display de 7 sergmentos, el cual permita visualizar números  en representación hexadecimal (0x0 a 0xF).  En el siguiente gráfico, se observa cual es el funcionamiento deseado del display:
 
 
+A  | B  | Cin | Out | Cout 
+-- | -- | --  | --  |  --
+
 | ![Display gif](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Seven_segment_display-animated.gif/478px-Seven_segment_display-animated.gif) | ![sseg](https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/7_segment_display_labeled.svg/1024px-7_segment_display_labeled.svg.png)
  Imagen tomada de [User:Guam + Various](https://commons.wikimedia.org/wiki/File:Seven_segment_display-animated.gif)
 
