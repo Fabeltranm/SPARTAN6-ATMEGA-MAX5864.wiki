@@ -5,4 +5,4 @@
 * week 2:   [Presentación](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/docs/docAP/week2.pdf) 
       [laboratorio](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/wiki/Introducción#ejercicio-2---diseño-de-sumador-4-bit)      [HDL sumador 4b](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/tree/master/lab/lab02-sumador4b)
 * week 3:   [Presentación](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/docs/docAP/week3.pdf) 
-[laboratorio](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/wiki/Introducci%C3%B3n#ejercicio-3---dise%C3%B1o-bcd-7seg)      [BCD to 7 seg](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/tree/master/lab/lab003-BCD2SSeg)
+[laboratorio](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/wiki/Introducci%C3%B3n#ejercicio-3---dise%C3%B1o-bcd-7seg)      [BCD to 7 seg](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/tree/master/lab/lab03-BCD2SSeg)
