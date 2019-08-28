@@ -285,7 +285,7 @@ Para ello recuerde  que puede hacer uso, bien sea, de las tablas de verdad o de 
 ** Implementación en la FPGA ** :   crea el archivo UCF o XCF  e implemente  en la FPGA el sistema diseñado.  En la siguiente gráfica  se da un ejemplo de la implementan del `BCD to SSEG` en la tarjeta Basys2 
 
 
-![bcd_impl](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/Lab03-BCD2SSeg/doc/BCD2SSeg_imple.jpg)
+![bcd_impl](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab03-BCD2SSeg/doc/BCD2SSeg_imple.jpg)
 
 
 ** Compruebe el funcionamiento **
