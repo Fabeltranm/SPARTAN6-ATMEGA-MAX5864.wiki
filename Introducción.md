@@ -268,7 +268,7 @@ A continuación se presentan los pasos recomendados para el ejercicio:
 
 **Definir la caja funcional del BCD**: 
 
-![bcd_black](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/Lab03-BCD2SSeg/doc/BCD2SSeg.jpg)
+![bcd_black](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab03-BCD2SSeg/doc/BCD2SSeg.jpg)
 
 Si observa la caja negra/ funcional  ademas  de la salidad de 7 segmentos contiene  una salida `An`. esta salida es para conectar eventualmente el ánodo del display y  poder hacer visualización dinámica, cuando se tiene mas de un display conectado.
 
