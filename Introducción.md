@@ -266,14 +266,14 @@ Imagen tomada de [User:Guam + Various](https://commons.wikimedia.org/wiki/File:S
 
 A continuación se presentan los pasos recomendados para el ejercicio:
 
-* ** Definir la caja funcional del BCD **: 
+**Definir la caja funcional del BCD**: 
 
 ![bcd_black](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/Lab03-BCD2SSeg/doc/BCD2SSeg.jpg)
 
 Si observa la caja negra/ funcional  ademas  de la salidad de 7 segmentos contiene  una salida `An`. esta salida es para conectar eventualmente el ánodo del display y  poder hacer visualización dinámica, cuando se tiene mas de un display conectado.
 
 
-* ** Definir la descripción Funcional **
+**Definir la descripción Funcional**
 
 Para ello recuerde  que puede hacer uso, bien sea, de las tablas de verdad o de la descripción algorítmica del BCD a  siete segmentos. Recuerde que cada Segmento es una salida  del diseño. Ejemplo, si desea  visualizar el número **1**, la salida seria  de `Sseg es 0110000`. observe la gráfica a continuación, para generar las salidas acorde al número de entrada.
 
@@ -281,14 +281,14 @@ Para ello recuerde  que puede hacer uso, bien sea, de las tablas de verdad o de 
 
 
 * Definir en  HDL el comportamiento del sistema ** :  Use Verilog para hacer la descripción funcional
-** simulación de Sistema ** :  Use el Testbench para este fin.
-** Implementación en la FPGA ** :   crea el archivo UCF o XCF  e implemente  en la FPGA el sistema diseñado.  En la siguiente gráfica  se da un ejemplo de la implementan del `BCD to SSEG` en la tarjeta Basys2 
+**simulación de Sistema** :  Use el Testbench para este fin.
+**Implementación en la FPGA** :   crea el archivo UCF o XCF  e implemente  en la FPGA el sistema diseñado.  En la siguiente gráfica  se da un ejemplo de la implementan del `BCD to SSEG` en la tarjeta Basys2 
 
 
 ![bcd_impl](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab03-BCD2SSeg/doc/BCD2SSeg_imple.jpg)
 
 
-** Compruebe el funcionamiento **
+**Compruebe el funcionamiento**
 
 > **NOTA:** La solución del ejercicio la encuentra en el siguiente [link](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/tree/master/lab/lab03-BCD2SSeg)
 
