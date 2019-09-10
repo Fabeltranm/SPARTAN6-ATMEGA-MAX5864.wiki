@@ -293,6 +293,6 @@ Para ello recuerde  que puede hacer uso, bien sea, de las tablas de verdad o de 
 > **NOTA:** La solución del ejercicio la encuentra en el siguiente [link](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/tree/master/lab/lab03-BCD2SSeg)
 
 
-** Bonus **.  implementar  la visualización dinámica de 4 displays 
+**Bonus**.  implementar  la visualización dinámica de 4 displays 
 
 
