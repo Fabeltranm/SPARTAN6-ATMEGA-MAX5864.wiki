@@ -300,5 +300,10 @@ Para ello recuerde  que puede hacer uso, bien sea, de las tablas de verdad o de 
 # Ejercicio 4 - Visualización Dinámica 4 Display- Segmentos
 
 
- 
+Si el diseño digital de algún sistema se requiere mas de un display de 7 segmentos, es necesario  generar una visualización tal que sean necesarios el menor número de pines para conectar todos los display en con la FPGA.
+En la mayoría de los casos, los 7 pines de los cátodos están inter-conectados entre cada display, y por lo tanto, se debe  realizar una multiplexación  entre los Anados de cada Display.
+
+
+
+
 
