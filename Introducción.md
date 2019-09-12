@@ -296,3 +296,9 @@ Para ello recuerde  que puede hacer uso, bien sea, de las tablas de verdad o de 
 **Bonus**.  implementar  la visualización dinámica de 4 displays 
 
 
+
+# Ejercicio 4 - Visualización Dinámica 4 Display- Segmentos
+
+
+ 
+
