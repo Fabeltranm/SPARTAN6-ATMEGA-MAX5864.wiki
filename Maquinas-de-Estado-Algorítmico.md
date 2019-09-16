@@ -46,7 +46,7 @@ Se especificar la unidad de control (FSM) utilizando diagramas de estado, genera
 
 ## HDL
 
-Una Vez  realizada la especificación y los diagramas se procede a realizar la descripción del  hardware  con ayuda de CAD. para ello se describe el hardware en verilog y se encuentra en este [link](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/tree/master/lab/lab05_multiplicador_ASM)
+Una vez realizada la especificación y los diagramas se procede a realizar la descripción del  hardware  con ayuda de CAD. para ello se describe el hardware en verilog y se encuentra en este [link](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/tree/master/lab/lab05_multiplicador_ASM)
 
 
 ```verilog
@@ -133,6 +133,63 @@ end
 
 endmodule
 ```
+## Simulación de Funcionamiento 
+### Generar el testbench 
+```verilog
 
+module testbench; 
+
+// Inputs
+reg [2:0] MR;
+reg [2:0] MD;
+reg init;
+reg clk;
+
+// Outputs
+wire [5:0] pp;
+wire done;
+
+// Instantiate the Unit Under Test (UUT)
+multiplicador uut (
+	.MR(MR), 
+	.MD(MD), 
+	.init(init), 
+	.clk(clk), 
+	.pp(pp), 
+	.done(done)
+);
+
+always #1 clk = ~clk;
+
+initial begin
+ #10 init = 0;
+	
+ init = 0;
+ clk = 0;
+ MD=0;
+ for (MR = 0; MR < 8; MR = MR + 1) begin
+	if(MR==0)begin
+		 MD=MD+1;
+	end
+	#2; init = 1;
+	#2; init = 0;
+	#20 
+  // while (done==0);
+	#5 $display("el valor de %d * %d = %d", MD,MR,pp) ;
+ end
+end
+
+
+endmodule
+
+```
+### Simulación
+
+![simulacion](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab05_multiplicador_ASM/doc/tb_multi.jpg)
+
+## Adicional 
+
+1. Implementar el diseño en la FPGA
+2. Modificar o Añadir los bloques necesarios para realizar la multiplicación de 16 bit  y que  la visualización  en 4 display de 7 segmentos.
 
 # Divisor
