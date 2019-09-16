@@ -227,7 +227,7 @@ El diagrama estructural, se soporta en los componentes desarrollados en los ante
 # Implementación
 
 1. Definir el diagrama estructurar interno de cada bloque funcionar 
-2. Descargar la estructura propuesta de la  Unidad Aritmética [lab06 unidad Aritmética](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/tree/master/lab/lab06_Unidad_aritmetica). Ademas de contar con el archivo `alu.v`, tiene la carpeta `src` que cuenta con las 5 carpetas de cada componentes
+2. Descargar la estructura propuesta de la  Unidad Aritmética [lab06 unidad Aritmética](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/tree/master/lab/lab06_Unidad_aritmetica). Este proyecto cuenta con el archivo `alu.v` y, tiene la carpeta `src` que cuenta con las 5 carpetas de cada componente.
 3. Implementar `alu.v` en la FPGA, y  comprobar el funcionamiento  de la suma la multiplicación y la visualización
 4. Incluir el  HDL para le divisor  realizado en el ejercicio anterior, en la carpeta `src/divisor`  y, adicione los archivos e instanciar el bloque divisor.
 5. Diseñar el bloque restador, adicianar dicho bloque a la respectiva carpeta e instanciar el modulo en `alu.v`.
