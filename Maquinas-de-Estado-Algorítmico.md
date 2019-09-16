@@ -222,6 +222,18 @@ Según las especificaciones anteriormente descrita, la caja funcional de la unid
 
 ![estructural](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab06_Unidad_aritmetica/doc/diagraEstructural.png)
 
-El diagrama estructural, se soporta en lso componentes desarrollados en los anteriores laboratorios. De esta manera,  tanto el sumador, el multiplicador  y el divisor, son tomados de los lab2, lab5 y lab4  respectivamente.
+El diagrama estructural, se soporta en los componentes desarrollados en los anteriores laboratorios. De esta manera,  tanto el sumador, el multiplicador  y el Display, son tomados de los lab2, lab5 y lab4  respectivamente. Adicional a la estructura de cada operación se encuentra el decodificador  y el multiplexador.
+
+# Implementación
+
+1. Definir el diagrama estructurar interno de cada bloque funcionar 
+2  Descargar la estructura propuesta de la  Unidad Aritmética [lab06 unidad Aritmética](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/tree/master/lab/lab06_Unidad_aritmetica). Ademas de contar con el archivo `alu.v`, tiene la carpeta `src` que cuenta con las 5 carpetas de cada componentes
+3. Implementar `alu.v` en la FPGA, y  comprobar el funcionamiento  de la suma la multiplicación y la visualización
+4. Incluir el  HDL para le divisor  realizado en el ejercicio anterior, en la carpeta `src/divisor`  y, adicione los archivos e instanciar el bloque divisor.
+5. Diseñar el bloque restador, adicianar dicho bloque a la respectiva carpeta e instanciar el modulo en `alu.v`.
+6. Realizar el testbench del bloque alu.
+7. implementar el sistema completo en la FPGA.
+  
+
  
 
