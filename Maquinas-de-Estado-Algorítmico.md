@@ -9,7 +9,7 @@ Para el diseño de maquinas de Estado algorítmico, se establece el siguiente pr
 5.  Simulación y pruebas.
 
 
-# Multiplicador
+# Lab 5: Multiplicador
 
 ## Descripción general del sistema: (tomado del documento de clase)
 
@@ -190,7 +190,7 @@ El sistema, además debe tener la señal de inicialización de la división `INI
 3. Definir la Arquitectura de datapath.
 4. Definir la FSM de la Unidad de Control.
 
-# Datapath unidad de suma, resta, multiplicación, división y visualización BCD
+# Lab 6: Unidad de suma, resta, multiplicación, división y visualización BCD
 
 La unidad aritmética, es tal que cuenta con componentes para realizar operaciones aritméticas. cada operación aritmética es ejecutada acuerdo al código de la operación. 
 
