@@ -134,11 +134,12 @@ end
 endmodule
 ```
 ## Simulación de Funcionamiento 
+Luego de realizar la descripción de multiplicador en verilog y antes de realizar la implementación, se realiza el test del sistema para lo cual se diseña el archivos de testbench y se genera la simulación
+
 ### Generar el testbench 
+
 ```verilog
-
 module testbench; 
-
 // Inputs
 reg [2:0] MR;
 reg [2:0] MD;
@@ -149,37 +150,23 @@ reg clk;
 wire [5:0] pp;
 wire done;
 
-// Instantiate the Unit Under Test (UUT)
-multiplicador uut (
-	.MR(MR), 
-	.MD(MD), 
-	.init(init), 
-	.clk(clk), 
-	.pp(pp), 
-	.done(done)
-);
+multiplicador uut (.MR(MR), .MD(MD), .init(init), .clk(clk), .pp(pp), .done(done));
 
 always #1 clk = ~clk;
 
 initial begin
  #10 init = 0;
-	
- init = 0;
  clk = 0;
  MD=0;
  for (MR = 0; MR < 8; MR = MR + 1) begin
 	if(MR==0)begin
-		 MD=MD+1;
+            MD=MD+1;
 	end
 	#2; init = 1;
 	#2; init = 0;
-	#20 
-  // while (done==0);
-	#5 $display("el valor de %d * %d = %d", MD,MR,pp) ;
+	#25 $display("el valor de %d * %d = %d", MD,MR,pp) ;
  end
 end
-
-
 endmodule
 
 ```
@@ -192,4 +179,16 @@ endmodule
 1. Implementar el diseño en la FPGA
 2. Modificar o Añadir los bloques necesarios para realizar la multiplicación de 16 bit  y que  la visualización  en 4 display de 7 segmentos.
 
-# Divisor
+# Ejercicio Divisor
+
+Diseñar la arquitectura (Unidad de Control  y Datapath) de un Divisor de 16 bits sin signo.
+
+El sistema, además debe tener la señal de inicialización de la división `INIT`, la señal de  terminar la operación `Done`. para ello:
+
+1. Definir la caja negra.
+2. Definir el Flujo de datos. 
+3. Definir la Arquitectura de datapath.
+4. Definir la FSM de la Unidad de Control.
+
+# Datapath unidad de suma, resta, multiplcación, división y visualización BCD
+
