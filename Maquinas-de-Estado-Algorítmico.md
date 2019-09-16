@@ -1,6 +1,163 @@
-# introducción
+# Introducción
+
+Para el diseño de maquinas de Estado algorítmico, se establece el siguiente proceso
+ 
+1.  Elaborar un diagrama de flujo que describa la funcionalidad deseada.
+2.  Identificar los componentes del DataPath. 
+3.  Identificar las señales necesarias para controlar el Datapath y la interconexión. 
+4.  Especificar la unidad de control (FSM) utilizando diagramas de estado. 
+5.  Simulación y pruebas.
+
 
 # Multiplicador
+
+## Descripción general del sistema: (tomado del documento de clase)
+
+El algoritmo de multiplicación que se implementa se basa en productos parciales (PP). Se realiza la multiplicación iniciando con el bit menos significativo del multiplicador, el resultado de la multiplicación se suma al primer producto parcial y se obtiene  el segundo producto parcial; si el bit del multiplicador es `0` no se afecta el contenido de PP, por lo que no se realiza la suma. A continuación se realiza la multiplicación del siguiente bit (a la izquierda del LSB) y el resultado se suma al producto parcial pero corrido un bit a la izquierda. Este proceso continua hasta completar todos los bits del multiplicador y el último producto parcial es el resultado final. 
+
+La descripción de la operación esta en las presentaciones de clase 
+
+## Descripción de la caja Funcional  (in/out)
+
+La caja funcional o caja negra   tiene como entradas multiplicando y el multiplicador **(A y B)**, señales de **m** bits cada una. la salida es el resultado de la multiplicación **PP** (Bus de 2m Bits). Ademas, la señal de reloj (**CLOCK**), entrada. Las señales **INIT** y **DONE**, entrada y salida, se utilizan para iniciar el proceso de multiplicación e indicar que el resultado esta a disponible respectivamente
+
+
+![multi caja funcional](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab05_multiplicador_ASM/doc/multi2.png)
+
+## Descripción funcional:
+
+Según la descripción se procede a elaborar un diagrama de flujo que describa la funcionalidad deseada.
+
+![multi diagrama](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab05_multiplicador_ASM/doc/multi3.png)
+
+
+## Datapath:
+
+A partir de este diagrama, se identifican 6 componentes  que conforman el datapath, y las señales de control y estados
+
+![datapath_verolog](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab05_multiplicador_ASM/doc/multi4-verilog.png)
+
+
+## Unidad de Control:
+
+Se especificar la unidad de control (FSM) utilizando diagramas de estado, generados a partir del diagrama de flujo
+
+![multi_UC](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/lab/lab05_multiplicador_ASM/doc/multi5-verilog.png)
+
+## HDL
+
+Una Vez  realizada la especificación y los diagramas se procede a realizar la descripción del  hardware  con ayuda de CAD. para ello se describe el hardware en verilog y se encuentra en este [link](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/tree/master/lab/lab05_multiplicador_ASM)
+
+
+```verilog
+module multiplicador( input [2:0] MR, 
+							 input [2:0] MD, 
+							input init, 
+							 input clk,  
+							 output reg [5:0] pp, 
+							 output reg done
+    );
+
+reg sh;
+reg rst;
+reg add;
+reg [5:0] A;
+reg [2:0] B;
+wire z;
+
+reg [2:0] status =0;
+
+// bloque comparador 
+assign z=(B==0)?1:0;
+
+
+//bloques de registros de desplazamiento para A y B
+always @(posedge clk) begin
+   
+	if (rst) begin
+		A = {3'b000,MD};
+		B = MR;
+	end
+	else	begin 
+		if (sh) begin
+			A= A << 1;
+			B = B >> 1;
+		end
+	end
+
+end 
+
+//bloque de add pp
+always @(posedge clk) begin
+   
+	if (rst) begin
+		pp =0;
+	end
+	else	begin 
+		if (add) begin
+		pp =pp+A;
+		end
+	end
+
+end
+
+// FSM 
+parameter START =0,  CHECK =1, ADD =2, SHIFT =3, END1 =4;
+
+always @(posedge clk) begin
+	case (status)
+	START: begin
+		sh=0;
+		add=0;
+		if (init) begin
+			status=CHECK;
+			done =0;
+			rst=1;
+		end
+		end
+	CHECK: begin 
+	
+		done=0;
+		rst=0;
+		sh=0;
+		add=0;
+		if (B[0]==1)
+			status=ADD;
+		else
+			status=SHIFT;
+		end
+	ADD: begin
+		done=0;
+		rst=0;
+		sh=0;
+		add=1;
+		status=SHIFT;
+		end
+	SHIFT: begin
+		done=0;
+		rst=0;
+		sh=1;
+		add=0;
+		if (z==1)
+			status=END1;
+		else
+			status=CHECK;
+		end
+	END1: begin
+		done =1;
+		rst =0;
+		sh =0;
+		add =0;
+		status =START;
+	end
+	 default:
+		status =START;
+	endcase 
+	
+end 
+
+endmodule
+```
 
 
 # Divisor
