@@ -7,7 +7,7 @@
 * week 3:   [Presentación](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/docs/docAP/week3.pdf) 
 [laboratorio](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/wiki/Introducci%C3%B3n#ejercicio-3---dise%C3%B1o-bcd-7seg)      [BCD to 7 seg](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/tree/master/lab/lab03-BCD2SSeg)
 * week 4:   [Presentación](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/docs/docAP/week3.pdf) 
-[laboratorio](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/wiki/Introducci%C3%B3n#ejercicio-4---visualizaci%C3%B3n-din%C3%A1mica-4-display--segmentos)      [ HEX to 4 Display]()https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/tree/master/lab/lab04_display_7segx4
+[laboratorio](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/wiki/Introducci%C3%B3n#ejercicio-4---visualizaci%C3%B3n-din%C3%A1mica-4-display--segmentos)      [ HEX to 4 Display](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/tree/master/lab/lab04_display_7segx4)
 
 
 
