@@ -14,8 +14,8 @@ Se debe diseñar un banco de registro tal que:
 
 
 **Opcional. Da mas puntos:**
-* Pre cargar el banco de registro con información.  _Usar $readmenh_
-* Usar solamente 8 interruptores y un pulsador.
+* Pre cargar el banco de registro con información.  _Usar $readmenh_  (Investigar: "Initialize Memory in Verilog").
+* Usar solamente 8 interruptores y un pulsador (Configurar el bloque de decodificador de entrada).
 
 Entregables:
 
