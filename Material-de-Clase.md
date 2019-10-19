@@ -9,10 +9,10 @@
 * week 4:   [Presentación](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/docs/docAP/week3.pdf) 
 [laboratorio](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/wiki/Introducci%C3%B3n#ejercicio-4---visualizaci%C3%B3n-din%C3%A1mica-4-display--segmentos)      [ HEX to 4 Display](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/tree/master/lab/lab04_display_7segx4)
 * week 5: Presentación [laboratorio](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/wiki/Maquinas-de-Estado-Algorítmico#lab-5-multiplicador) [Multiplicador ASM](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/tree/master/lab/lab05_multiplicador_ASM) Divisor 
-* week 6: [Presentación] (https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/docs/docAP/week6_AP.pdf) [laboratorio](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/wiki/Maquinas-de-Estado-Algorítmico#lab-6-unidad-de-suma-resta-multiplicación-división-y-visualización-bcd) [Unidad Aritmética](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/tree/master/lab/lab06_Unidad_aritmetica)
+* week 6: [Presentación](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/docs/docAP/week6_AP.pdf) [laboratorio](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/wiki/Maquinas-de-Estado-Algorítmico#lab-6-unidad-de-suma-resta-multiplicación-división-y-visualización-bcd) [Unidad Aritmética](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/tree/master/lab/lab06_Unidad_aritmetica)
 
-* week 7: [Presentación] (https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/docs/docAP/week7_AP.pdf) laboratorio Banco de Registro
-* week 8: [Presentación] (https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/docs/docAP/week8_AP.pdf) [laboratorio](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/wiki/Banco-de-registro-Entrega) [ taller cache.s](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/docs/docAP/cache.s)
+* week 7: [Presentación](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/docs/docAP/week7_AP.pdf) laboratorio Banco de Registro
+* week 8: [Presentación](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/docs/docAP/week8_AP.pdf) [laboratorio](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/wiki/Banco-de-registro-Entrega) [ taller cache.s](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/docs/docAP/cache.s)
 
 
 
