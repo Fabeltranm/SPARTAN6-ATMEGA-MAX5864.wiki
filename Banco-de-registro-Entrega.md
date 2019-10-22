@@ -2,7 +2,6 @@
 Se debe diseñar un banco de registro tal que:
 
 * El banco de registro debe tener 16 registros de R/W.
-* El tamaño de palabra de cada registro debe parametrizable ( Por defecto =4 bits).
 * Permitir la lectura de 2 registros  simultáneamente 
 * Permitir la escritura  de 1 registro, acorde a la señal de control regwrite
 * Contar con señal de rst, la cual  ponga  todos los registros en un valor conocido.
@@ -14,8 +13,8 @@ Se debe diseñar un banco de registro tal que:
 
 
 **Opcional. Da mas puntos:**
+* Parametrizar el tamaño de palabra de cada registro  y la cantidad de registro ( Por defecto =4 bits).
 * Pre cargar el banco de registro con información.  _Usar $readmenh_  (Investigar: "Initialize Memory in Verilog").
-* Usar solamente 8 interruptores y un pulsador (Configurar el bloque de decodificador de entrada).
 
 Entregables:
 
