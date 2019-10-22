@@ -13,7 +13,7 @@ Se debe diseñar un banco de registro tal que:
 
 
 **Opcional. Da mas puntos:**
-* Parametrizar el tamaño de palabra de cada registro  y la cantidad de registro ( Por defecto =4 bits).
+* Parametrizar el tamaño de palabra de cada registro  y la cantidad de registro ( Por defecto =4 bits). Se recomienda leer el documento de este [link](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-884-complex-digital-systems-spring-2005/related-resources/parameter_models.pdf) .
 * Pre cargar el banco de registro con información.  _Usar $readmenh_  (Investigar: "Initialize Memory in Verilog").
 
 Entregables:
