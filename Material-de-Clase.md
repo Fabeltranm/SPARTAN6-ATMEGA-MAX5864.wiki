@@ -16,9 +16,10 @@
 
 
 
-[link para subir la documentación y el HDL](https://docs.google.com/forms/d/e/1FAIpQLSdxR0tctIUBYliMKC8UNsdb8HnGsEqz03equC9ospIzNcMARw/viewform?usp=sf_link)
+[Link para subir la documentación y el HDL de la primera entrega](https://docs.google.com/forms/d/e/1FAIpQLSdxR0tctIUBYliMKC8UNsdb8HnGsEqz03equC9ospIzNcMARw/viewform?usp=sf_link)
 
 
+[Link para subir la documentacióny el HDL de la segunda Entrega](https://docs.google.com/forms/d/e/1FAIpQLSe1Qv445HhPuE6WhtSAyZemKN2Vuy3rxZ7jv28M4xL_PwJ8rg/viewform)
 
 
 
