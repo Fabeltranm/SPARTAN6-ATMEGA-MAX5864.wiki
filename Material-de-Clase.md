@@ -12,7 +12,7 @@
 * week 6: [Presentación](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/docs/docAP/week6_AP.pdf) [laboratorio](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/wiki/Maquinas-de-Estado-Algorítmico#lab-6-unidad-de-suma-resta-multiplicación-división-y-visualización-bcd) [Unidad Aritmética](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/tree/master/lab/lab06_Unidad_aritmetica)
 
 * week 7: [Presentación](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/docs/docAP/week7_AP.pdf) laboratorio Banco de Registro
-* week 8: [Presentación](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/docs/docAP/week8_AP.pdf) [laboratorio](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/wiki/Banco-de-registro-Entrega) [ taller cache.s](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/docs/docAP/cache.s)
+* week 8: [Presentación](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/docs/docAP/week8_AP%20(3).pdf) [laboratorio](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/wiki/Banco-de-registro-Entrega) [ taller cache.s](https://github.com/Fabeltranm/SPARTAN6-ATMEGA-MAX5864/blob/master/docs/docAP/cache.s)
 
 
 
