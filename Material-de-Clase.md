@@ -22,4 +22,7 @@
 [Link para subir la documentacióny el HDL de la segunda Entrega](https://docs.google.com/forms/d/e/1FAIpQLSe1Qv445HhPuE6WhtSAyZemKN2Vuy3rxZ7jv28M4xL_PwJ8rg/viewform)
 
 
+[Link para subir la documentación de la tercera Entrega](https://docs.google.com/forms/d/e/1FAIpQLSc150JPPnfE0vpPt2NKmcIJXavkUZgDgD7eAvYEq9RnyVfKXA/viewform)
+
+
 
